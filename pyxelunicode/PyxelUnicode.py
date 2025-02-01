@@ -49,7 +49,7 @@ class PyxelUnicode(object):
         # dummy image for get text_size
         tmp = Image.new('RGB', (1, 1), (0, 0, 0))
         tmp_d = ImageDraw.Draw(tmp)
-        width, height = tmp_d.textsize(char, font=font)
+        _, _, width, height = tmp_d.textbbox((0, 0), text=char, font=font)
 
         # background: transparent
         img = Image.new('RGB', (width, height), (0, 0, 0))
