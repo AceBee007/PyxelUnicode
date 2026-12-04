@@ -1,5 +1,3 @@
-###### Requirements without Version Specifiers ######`
-Pillow
-
 ###### Requirements with Version Specifiers ######`
+Pillow >= 8.0.0            # supported ImageDraw.textbbox()
 pyxel >= 1.4.0             # supported pyxel.pset()

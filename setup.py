@@ -8,7 +8,7 @@ setuptools.setup(
     version="1.0.4",
     install_requires=[
         "pyxel",
-        "Pillow",
+        "Pillow>=8.0.0",  # ImageDraw.textbbox()
     ],
     author="AceBee007",
     author_email="acebee007github.robinia@slmail.me",
