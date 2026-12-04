@@ -5,10 +5,10 @@ with open("README.md", "r") as fh:
 
 setuptools.setup(
     name="pyxelunicode", # Replace with your own username
-    version="1.0.4",
+    version="1.0.5",
     install_requires=[
         "pyxel",
-        "Pillow",
+        "Pillow>=8.0.0",  # ImageDraw.textbbox()
     ],
     author="AceBee007",
     author_email="acebee007github.robinia@slmail.me",

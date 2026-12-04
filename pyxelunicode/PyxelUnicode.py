@@ -49,7 +49,8 @@ class PyxelUnicode(object):
         # dummy image for get text_size
         tmp = Image.new('RGB', (1, 1), (0, 0, 0))
         tmp_d = ImageDraw.Draw(tmp)
-        width, height = tmp_d.textsize(char, font=font)
+        # textsize() was removed in Pillow 10; bbox right/bottom from (0, 0) is the same size
+        _, _, width, height = tmp_d.textbbox((0, 0), char, font=font)
 
         # background: transparent
         img = Image.new('RGB', (width, height), (0, 0, 0))
